@@ -150,7 +150,7 @@ details.collapsible[open] > summary .summary-hint { display: none; }
 <div class="grid-2">
 <div class="panel">
 <h2>Households Served</h2>
-<p class="sub">Quarterly average of estimated households, interpolated between two known invoice periods (see methodology)</p>
+<p class="sub">Quarterly average of estimated households, interpolated between three known invoice periods (see methodology)</p>
 <div class="chart-box tall" id="hhChart"></div>
 </div>
 <div class="panel">
@@ -229,7 +229,7 @@ details.collapsible[open] > summary .summary-hint { display: none; }
 </div>
 
 <footer>
-<strong>Methodology:</strong> Household counts are known for only two billing periods — Nov-2025 (10,739 = 8,062 RESI + 2,677 SENIOR curb-service units, per LWS invoice #1071703) and May-2026 (10,796 = 8,143 RESI + 2,653 SENIOR, per LWS invoice #1147620). All other months are linearly interpolated/extrapolated at the implied rate of +9.5 households/month, so per-household figures for those months are estimates, not billed counts. Pounds = tons × 2,000, divided by estimated households for that month. <strong>Brush &amp; leaf pick-up</strong> tonnage is estimated from chipper-truck loads (small chipper 6 CY/load, big chipper 16 CY/load) at an assumed 600 lbs per cubic yard for green chips fresh from the chipper, covering the Apr 13 – Jul 27, 2026 season to date; the Monthly Detail table lists the April–July figures alongside the solid-waste months.
+<strong>Methodology:</strong> Household counts are known for only three billing periods — Nov-2025 (10,739 = 8,062 RESI + 2,677 SENIOR curb-service units, per LWS invoice #1071703), May-2026 (10,796 = 8,143 RESI + 2,653 SENIOR, per LWS invoice #1147620) and Oct-2026 (10,653 = 8,001 RESI + 2,652 SENIOR). All other months are linearly interpolated between those counts (+9.5 households/month from Nov-2025 to May-2026, −28.6/month from May-2026 to Oct-2026) or, before Nov-2025, extrapolated at +9.5/month, so per-household figures for those months are estimates, not billed counts. Pounds = tons × 2,000, divided by estimated households for that month. <strong>Brush &amp; leaf pick-up</strong> tonnage is estimated from chipper-truck loads (small chipper 6 CY/load, big chipper 16 CY/load) at an assumed 600 lbs per cubic yard for green chips fresh from the chipper, covering the Apr 13 – Jul 27, 2026 season to date; the Monthly Detail table lists the April–July figures alongside the solid-waste months.
 </footer>
 </div>
 
@@ -254,11 +254,11 @@ const data = [
 ["Mar-26",899.89,232.56,177.12,4.89,10777.0],
 ["Apr-26",734.32,191.61,273.96,3.08,10786.5],
 ["May-26",798.22,212.31,298.25,4.27,10796.0],
-["Jun-26",960.75,234.91,268.05,5.05,10805.5],
-["Jul-26",758.81,191.49,155.25,4.09,10815.0],
-["Aug-26",789.67,222.19,239.81,5.22,10824.5],
-["Sep-26",918.59,242.11,241.08,4.13,10834.0],
-["Oct-26",704.45,187.31,194.20,5.23,10843.5],
+["Jun-26",960.75,234.91,268.05,5.05,10767.4],
+["Jul-26",758.81,191.49,155.25,4.09,10738.8],
+["Aug-26",789.67,222.19,239.81,5.22,10710.2],
+["Sep-26",918.59,242.11,241.08,4.13,10681.6],
+["Oct-26",704.45,187.31,194.20,5.23,10653.0],
 ];
 
 const rows = data.map(([m,trash,rec,yard,food,hh]) => ({
