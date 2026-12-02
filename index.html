@@ -155,7 +155,7 @@ details.collapsible[open] > summary .summary-hint { display: none; }
 </div>
 <div class="panel">
 <h2>Food Waste &amp; Pumpkin Diversion by Year</h2>
-<p class="sub">Annual totals diverted from landfill, in tons · 2021–2026 (2026 food waste is year-to-date; pumpkins not yet collected)</p>
+<p class="sub">Annual totals diverted from landfill, in tons · 2021–2026 (2026 is year-to-date; 13.67 tons of pumpkins from two pick-ups so far, one more scheduled for December)</p>
 <div id="foodLegend" class="chart-legend"></div>
 <div class="chart-box tall" id="foodChart"></div>
 </div>
@@ -447,7 +447,7 @@ axisTitle: 'Households'
 
 // Food waste & pumpkin diversion — yearly totals converted from pounds to tons
 const foodYears = ['2021', '2022', '2023', '2024', '2025', '2026 YTD'];
-const pumpkinTons = [4.4, 21.0, 21.87, 16.57, 12.895, 0]; // 8,800 / 42,000 / 43,740 / 33,140 / 25,790 lbs; 2026 not yet collected
+const pumpkinTons = [4.4, 21.0, 21.87, 16.57, 12.895, 13.67]; // 8,800 / 42,000 / 43,740 / 33,140 / 25,790 lbs; 2026 YTD = 6.93 + 6.74 tons (two pick-ups; one more in December)
 // 2026 food waste = year-to-date sum of the Food Waste (tons) column from the monthly detail
 const food2026Ytd = rows.filter(r => r.month.endsWith('-26')).reduce((s, r) => s + r.food, 0);
 const foodWasteTons = [12.845, 18.299, 20.744, 20.0, 20.0, food2026Ytd]; // 25,691 / 36,597 / 41,488 / 40,000 / 40,000 lbs; 2026 from monthly detail
