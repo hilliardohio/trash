@@ -163,7 +163,7 @@ details.collapsible[open] > summary .summary-hint { display: none; }
 
 <div class="panel">
 <h2>Brush and Leaf Pick-Up by Month</h2>
-<p class="sub">Brush &amp; leaf chipped into the truck by the crew, tons (estimated at 600 lbs per cubic yard) · Apr–Jul 2026 · season total 69.75 tons (232.5 CY)</p>
+<p class="sub">Brush &amp; leaf chipped into the truck by the crew, tons (at 843 lbs per cubic yard, from weighed small-chipper loads) · Apr–Sep 2026 · season total 128.40 tons (304.5 CY)</p>
 <div id="brushLegend" class="chart-legend"></div>
 <div class="chart-box tall" id="brushChart"></div>
 </div>
@@ -229,7 +229,7 @@ details.collapsible[open] > summary .summary-hint { display: none; }
 </div>
 
 <footer>
-<strong>Methodology:</strong> Household counts are known for only three billing periods — Nov-2025 (10,739 = 8,062 RESI + 2,677 SENIOR curb-service units, per LWS invoice #1071703), May-2026 (10,796 = 8,143 RESI + 2,653 SENIOR, per LWS invoice #1147620) and Oct-2026 (10,653 = 8,001 RESI + 2,652 SENIOR). All other months are linearly interpolated between those counts (+9.5 households/month from Nov-2025 to May-2026, −28.6/month from May-2026 to Oct-2026) or, before Nov-2025, extrapolated at +9.5/month, so per-household figures for those months are estimates, not billed counts. Pounds = tons × 2,000, divided by estimated households for that month. <strong>Brush &amp; leaf pick-up</strong> tonnage is estimated from chipper-truck loads (small chipper 6 CY/load, big chipper 16 CY/load) at an assumed 600 lbs per cubic yard for green chips fresh from the chipper, covering the Apr 13 – Jul 27, 2026 season to date; the Monthly Detail table lists the April–July figures alongside the solid-waste months.
+<strong>Methodology:</strong> Household counts are known for only three billing periods — Nov-2025 (10,739 = 8,062 RESI + 2,677 SENIOR curb-service units, per LWS invoice #1071703), May-2026 (10,796 = 8,143 RESI + 2,653 SENIOR, per LWS invoice #1147620) and Oct-2026 (10,653 = 8,001 RESI + 2,652 SENIOR). All other months are linearly interpolated between those counts (+9.5 households/month from Nov-2025 to May-2026, −28.6/month from May-2026 to Oct-2026) or, before Nov-2025, extrapolated at +9.5/month, so per-household figures for those months are estimates, not billed counts. Pounds = tons × 2,000, divided by estimated households for that month. <strong>Brush &amp; leaf pick-up</strong> tonnage is estimated from chipper-truck loads (small chipper 6 CY/load, big chipper 16 CY/load) at 843.3 lbs per cubic yard — 5,060 lbs per small-chipper load, the average of two weighed loads (4,020 lbs on Aug 3 and 6,100 lbs on Sept 14). It covers the full 2026 season, Apr 13 – Sept 14, plus a final city sweep (14 CY, counted in September): 304.5 CY, or 128.40 tons. There was no weekly chipper service the weeks of Aug 17 and Aug 24 because of the August 11 wind storm cleanup. Each week is counted in the month it started; the Monthly Detail table lists the April–September figures alongside the solid-waste months.
 </footer>
 </div>
 
@@ -269,8 +269,8 @@ trashLb: trash*2000/hh, recLb: rec*2000/hh, yardLb: yard*2000/hh, foodLb: food*2
 const labels = rows.map(r => r.month);
 const colors = { trash: '#E4572E', recycle: '#2E86AB', yard: '#4C9A2A', food: '#A67C52' };
 
-// Brush & leaf pick-up tonnage by month (2026 chipper season, estimated at 600 lbs/CY)
-const brushByMonth = { 'Apr-26': 18.15, 'May-26': 16.20, 'Jun-26': 24.60, 'Jul-26': 10.80 };
+// Brush & leaf pick-up tonnage by month (2026 chipper season, 5,060 lbs per 6-CY small-chipper load = 843.3 lbs/CY; Sep-26 includes the final city sweep)
+const brushByMonth = { 'Apr-26': 25.51, 'May-26': 22.77, 'Jun-26': 34.58, 'Jul-26': 15.18, 'Aug-26': 11.81, 'Sep-26': 18.55 };
 
 // KPI cards — current-year YTD pounds per household vs the same YTD period a year earlier.
 // Each row's lb/hh already divides that month's tonnage by that month's own household count,
@@ -469,11 +469,11 @@ tickValues: [0, 5, 10, 15, 20, 25, 30],
 axisTitle: 'Tons'
 });
 
-// Brush and Leaf Pick-Up by Month (2026 chipper season) — estimated at 600 lbs per cubic yard
-const brushLabels = ['Apr-26', 'May-26', 'Jun-26', 'Jul-26'];
-const brushData = [18.15, 16.20, 24.60, 10.80];
+// Brush and Leaf Pick-Up by Month (2026 chipper season) — 843.3 lbs per cubic yard (weighed small-chipper loads); Sep-26 includes the final city sweep
+const brushLabels = ['Apr-26', 'May-26', 'Jun-26', 'Jul-26', 'Aug-26', 'Sep-26'];
+const brushData = [25.51, 22.77, 34.58, 15.18, 11.81, 18.55];
 drawLegend('brushLegend', [
-{ name: 'Brush & Leaf (tons @ 600 lb/CY)', color: colors.yard },
+{ name: 'Brush & Leaf (tons @ 843 lb/CY)', color: colors.yard },
 ]);
 drawBarChart('brushChart', brushLabels, [
 { name: 'Brush & Leaf', color: colors.yard, data: brushData },
