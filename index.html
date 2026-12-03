@@ -229,7 +229,7 @@ details.collapsible[open] > summary .summary-hint { display: none; }
 </div>
 
 <footer>
-<strong>Methodology:</strong> Household counts are known for only three billing periods — Nov-2025 (10,739 = 8,062 RESI + 2,677 SENIOR curb-service units, per LWS invoice #1071703), May-2026 (10,796 = 8,143 RESI + 2,653 SENIOR, per LWS invoice #1147620) and Oct-2026 (10,653 = 8,001 RESI + 2,652 SENIOR). All other months are linearly interpolated between those counts (+9.5 households/month from Nov-2025 to May-2026, −28.6/month from May-2026 to Oct-2026) or, before Nov-2025, extrapolated at +9.5/month, so per-household figures for those months are estimates, not billed counts. Pounds = tons × 2,000, divided by estimated households for that month. <strong>Brush &amp; leaf pick-up</strong> tonnage is estimated from chipper-truck loads (small chipper 6 CY/load, big chipper 16 CY/load) at 843.3 lbs per cubic yard — 5,060 lbs per small-chipper load, the average of two weighed loads (4,020 lbs on Aug 3 and 6,100 lbs on Sept 14). It covers the full 2026 season, Apr 13 – Sept 14, plus a final city sweep (14 CY, counted in September): 304.5 CY, or 128.40 tons. There was no weekly chipper service the weeks of Aug 17 and Aug 24 because of the August 11 wind storm cleanup. Each week is counted in the month it started; the Monthly Detail table lists the April–September figures alongside the solid-waste months.
+<strong>Methodology:</strong> Household counts are known for only three billing periods — Nov-2025 (10,739 = 8,062 RESI + 2,677 SENIOR curb-service units, per LWS invoice #1071703), May-2026 (10,796 = 8,143 RESI + 2,653 SENIOR, per LWS invoice #1147620) and Oct-2026 (10,815 billed residences, per the Local Waste resident billing list of Dec 3, 2026). All other months are linearly interpolated between those counts (+9.5 households/month from Nov-2025 to May-2026, +3.8/month from May-2026 to Oct-2026) or, before Nov-2025, extrapolated at +9.5/month, so per-household figures for those months are estimates, not billed counts. Pounds = tons × 2,000, divided by estimated households for that month. <strong>Brush &amp; leaf pick-up</strong> tonnage is estimated from chipper-truck loads (small chipper 6 CY/load, big chipper 16 CY/load) at 843.3 lbs per cubic yard — 5,060 lbs per small-chipper load, the average of two weighed loads (4,020 lbs on Aug 3 and 6,100 lbs on Sept 14). It covers the full 2026 season, Apr 13 – Sept 14, plus a final city sweep (14 CY, counted in September): 304.5 CY, or 128.40 tons. There was no weekly chipper service the weeks of Aug 17 and Aug 24 because of the August 11 wind storm cleanup. Each week is counted in the month it started; the Monthly Detail table lists the April–September figures alongside the solid-waste months.
 </footer>
 </div>
 
@@ -254,11 +254,11 @@ const data = [
 ["Mar-26",899.89,232.56,177.12,4.89,10777.0],
 ["Apr-26",734.32,191.61,273.96,3.08,10786.5],
 ["May-26",798.22,212.31,298.25,4.27,10796.0],
-["Jun-26",960.75,234.91,268.05,5.05,10767.4],
-["Jul-26",758.81,191.49,155.25,4.09,10738.8],
-["Aug-26",789.67,222.19,239.81,5.22,10710.2],
-["Sep-26",918.59,242.11,241.08,4.13,10681.6],
-["Oct-26",704.45,187.31,194.20,5.23,10653.0],
+["Jun-26",960.75,234.91,268.05,5.05,10799.8],
+["Jul-26",758.81,191.49,155.25,4.09,10803.6],
+["Aug-26",789.67,222.19,239.81,5.22,10807.4],
+["Sep-26",918.59,242.11,241.08,4.13,10811.2],
+["Oct-26",704.45,187.31,194.20,5.23,10815.0],
 ];
 
 const rows = data.map(([m,trash,rec,yard,food,hh]) => ({
